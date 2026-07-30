@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'DM Serif Display', Georgia, serif;
+  --font-mono: 'DM Mono', 'Courier New', monospace;
+
+  --color-bg: #F8F6F1;
+  --color-surface: #FFFFFF;
+  --color-ink: #111110;
+  --color-ink-light: #3D3C3A;
+  --color-muted: #EFECE6;
+  --color-muted-fg: #8B8480;
+  --color-gold: #C09B52;
+  --color-gold-pale: #F4EDD8;
+  --color-border: #E3DDD6;
+  --color-success: #2E7D55;
+  --color-error: #C0392B;
+  --color-digital: #2A5CB8;
+  --color-digital-pale: #EBF0FB;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #F8F6F1;
+  color: #111110;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #E3DDD6 transparent;
+}
+*::-webkit-scrollbar { width: 5px; height: 5px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background-color: #E3DDD6; border-radius: 2px; }
+
+input[type='range'] { accent-color: #C09B52; }
+
+::selection { background-color: #F4EDD8; color: #111110; }
